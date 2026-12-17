@@ -1,3 +1,7 @@
-#rill
-right now i am working on rill. 
-my plan is to make this even more horrible then rill. that's it.
+# Forge
+
+A cryptocurrency and blockchain built from scratch in Haskell.
+
+> **Not for real money.** This is a toy implementation and is not secure
+> against real attackers. Don't use it to hold value.
+
